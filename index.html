@@ -186,39 +186,11 @@
 </head>
 <body>
 
-  <!-- Animated Car Logo Splash Screen (Alternating Cyan/Magenta Headlights) -->
-  <div id="splash-screen" aria-hidden="true">
-    <div class="splash-ring-wrap">
-      <div class="splash-ring"></div>
-      <svg class="splash-car" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="splashGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#38f6ff" />
-            <stop offset="50%" stop-color="#8b5cf6" />
-            <stop offset="100%" stop-color="#ff2ae6" />
-          </linearGradient>
-        </defs>
-        <path d="M22 46 L30 30 Q50 26 70 30 L78 46" fill="none" stroke="url(#splashGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
-        <path d="M14 55 C14 48 18 46 25 46 L75 46 C82 46 86 48 86 55 L86 64 C86 68 83 70 77 70 L23 70 C17 70 14 68 14 64 Z" fill="none" stroke="url(#splashGrad)" stroke-width="3.6" stroke-linejoin="round" />
-        <polygon class="hl-cyan" points="21,54 33,55.8 32,60.2 21,59" fill="#38f6ff" />
-        <polygon class="hl-magenta" points="79,54 67,55.8 68,60.2 79,59" fill="#ff2ae6" />
-        <rect x="38" y="57" width="24" height="7.5" rx="3.2" fill="none" stroke="url(#splashGrad)" stroke-width="2.8" />
-        <path d="M21 70 V76 C21 78 22.8 79 25 79 H33 C35.2 79 37 78 37 76 V70" fill="none" stroke="#38f6ff" stroke-width="3.2" stroke-linecap="round" />
-        <path d="M63 70 V76 C63 78 64.8 79 67 79 H75 C77.2 79 79 78 79 76 V70" fill="none" stroke="#ff2ae6" stroke-width="3.2" stroke-linecap="round" />
-      </svg>
-    </div>
-    <div class="splash-brand">
-      <span class="brand-car">CarDesk</span>
-      <span class="brand-us">US</span>
-    </div>
-    <div class="splash-sub">5 AI Driver Tools • All 50 States + D.C.</div>
-  </div>
-
-  <!-- Sticky Navigation Bar -->
+  <!-- Sticky Navigation Bar (Clean Frameless Car Logo + CarDesk US — Opens Directly, Zero Splash Delay) -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="CarDesk US Master Hub Home">
-        <svg class="brand-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <svg class="brand-logo" style="width:48px;height:35px;" viewBox="10 24 80 58" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
             <linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stop-color="#38f6ff" />
@@ -226,17 +198,15 @@
               <stop offset="100%" stop-color="#ff2ae6" />
             </linearGradient>
           </defs>
-          <rect x="4" y="4" width="92" height="92" rx="22" fill="#050714" stroke="url(#navGrad)" stroke-width="3.8" />
-          <path d="M24 46 L31 32 Q50 28.5 69 32 L76 46" fill="none" stroke="url(#navGrad)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M17 54 C17 48 21 46 27 46 L73 46 C79 46 83 48 83 54 L83 62 C83 66 80 68 75 68 L25 68 C20 68 17 66 17 62 Z" fill="none" stroke="url(#navGrad)" stroke-width="3.4" stroke-linejoin="round" />
-          <polygon class="hl-cyan" points="23,54 34,55.5 33,59.5 23,58.5" fill="#38f6ff" />
-          <polygon class="hl-magenta" points="77,54 66,55.5 67,59.5 77,58.5" fill="#ff2ae6" />
-          <rect x="39" y="56" width="22" height="7" rx="3" fill="none" stroke="url(#navGrad)" stroke-width="2.6" />
-          <path d="M23 68 V73 C23 75 24.5 76 26.5 76 H33.5 C35.5 76 37 75 37 73 V68" fill="none" stroke="#38f6ff" stroke-width="2.9" stroke-linecap="round" />
-          <path d="M63 68 V73 C63 75 64.5 76 66.5 76 H73.5 C75.5 76 77 75 77 73 V68" fill="none" stroke="#ff2ae6" stroke-width="2.9" stroke-linecap="round" />
+          <path d="M22 46 L30 31 Q50 27 70 31 L78 46" fill="none" stroke="url(#navGrad)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 55 C15 48 19 46 26 46 L74 46 C81 46 85 48 85 55 L85 63 C85 67 82 69 76 69 L24 69 C18 69 15 67 15 63 Z" fill="none" stroke="url(#navGrad)" stroke-width="3.8" stroke-linejoin="round" />
+          <polygon class="hl-cyan" points="21,54 33,55.8 32,60.2 21,59" fill="#38f6ff" />
+          <polygon class="hl-magenta" points="79,54 67,55.8 68,60.2 79,59" fill="#ff2ae6" />
+          <rect x="38" y="57" width="24" height="7" rx="3" fill="none" stroke="url(#navGrad)" stroke-width="2.8" />
+          <path d="M21 69 V75 C21 77 22.8 78 25 78 H33 C35.2 78 37 77 37 75 V69" fill="none" stroke="#38f6ff" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M63 69 V75 C63 77 64.8 78 67 78 H75 C77.2 78 79 77 79 75 V69" fill="none" stroke="#ff2ae6" stroke-width="3.2" stroke-linecap="round" />
         </svg>
         <span><span class="brand-text-car">CarDesk</span> <span class="brand-text-us">US</span></span>
-        <span class="brand-pill">5 LIVE TOOLS</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
@@ -573,7 +543,7 @@
       </div>
     </section>
 
-    <!-- Interactive 5-Tool Deep-Dive Explorer (Clean Tabs, Zero Page Clutter) -->
+    <!-- Interactive 5-Tool Deep-Dive Explorer -->
     <section id="explorer" class="section">
       <div class="container">
         <div class="section-header">
@@ -933,4 +903,285 @@
           <div class="faq-item">
             <button type="button" class="faq-question" aria-expanded="false">
               <span>Which CarDesk US tools are 100% free, and what costs money?</span>
-              <span
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <strong>OBD &amp; Dashboard Light Checker</strong>, <strong>Toll &amp; DMV Scam Checker</strong>, and <strong>Gas Receipt &amp; MPG Tracker</strong> are 100% free with no login and no paywall. <strong>Ticket AI</strong> gives a free 30-second dismissal check (optional $9.99 single packet or $14.99 3-ticket bundle), and <strong>BuyerCheck AI</strong> includes 4 free daily AI ad scans + 1 starter VIN credit (optional $8.99 one-time 5-Car Pass). We never charge recurring monthly subscriptions.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are these tools built for all 50 U.S. states — and can drivers worldwide use them?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes. Our primary focus is drivers across <strong>all 50 U.S. states and Washington, D.C.</strong> — including municipal parking deadlines, U.S. DOT NHTSA VIN records, U.S. toll agencies, and IRS mileage benchmarks. Because OBD-II standards and fuel tracking work globally, international drivers worldwide can also use our diagnostic and gas utilities directly in their browser.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How does CarDesk US handle my photos, receipts, and privacy?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                All tools are privacy-first. Gas logs remain locally inside your browser’s LocalStorage (with 1-click delete), and images uploaded to the OBD Checker, Scam Checker, or Gas Receipt Scanner are processed in real time with zero permanent server photo storage. We never sell personal data to dealerships, insurers, or marketers.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is CarDesk US affiliated with a DMV, law firm, dealership, or CPA?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No. CarDesk US is an independent AI self-help automotive software ecosystem owned and operated by <strong>MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</strong>. We provide self-help informational and productivity software only — not legal, tax, mechanical, or government/DMV advice.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- U.S. Compliant Footer & Mandatory Legal Disclaimer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-top-links" aria-label="CarDesk US Subdomain Directory">
+        <a href="https://ticket.cardeskus.com/">Ticket Appeal AI</a>
+        <a href="https://buyercheck.cardeskus.com/">BuyerCheck AI</a>
+        <a href="https://obdcheck.cardeskus.com/">OBD &amp; Dash Light Checker</a>
+        <a href="https://scamcheck.cardeskus.com/">Toll &amp; DMV Scam Checker</a>
+        <a href="https://gas.cardeskus.com/">Gas Receipt &amp; MPG Tracker</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="legal-box">
+        <strong>Legal &amp; Compliance Disclaimer:</strong> CarDesk US (<strong>www.cardeskus.com</strong> and its official subdomains <strong>ticket.cardeskus.com</strong>, <strong>buyercheck.cardeskus.com</strong>, <strong>obdcheck.cardeskus.com</strong>, <strong>scamcheck.cardeskus.com</strong>, and <strong>gas.cardeskus.com</strong>) is an independent <strong>AI self-help automotive software and productivity suite</strong> owned and operated by <strong>MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</strong>. We are <strong>NOT</strong> a law firm, attorney, licensed vehicle inspector, certified mechanic, CPA/tax advisor, auto dealership, toll authority, or state/federal DMV or government agency, and we do not provide legal, financial, tax, or mechanical advice. All ticket appeal drafts, dismissal odds, used-car risk scores, public U.S. DOT NHTSA recall summaries, OBD-II safety ratings, repair cost ranges, toll scam assessments, and IRS mileage/fuel estimates are for <strong>self-help informational guidance only</strong>. Always obey traffic safety rules, pull over safely when critical red warning lights appear, verify official balances or citations directly via verified <strong>.gov</strong> or municipal portals, complete an independent mechanic Pre-Purchase Inspection (PPI) and state DMV title check before buying any used vehicle, and consult a qualified CPA or attorney for official tax or legal advice.
+      </div>
+
+      <div class="footer-policy-links">
+        <button type="button" data-modal="refund">7-Day Refund Policy</button>
+        <button type="button" data-modal="terms">Terms of Service</button>
+        <button type="button" data-modal="privacy">Privacy Policy (U.S. / CCPA / Global)</button>
+        <button type="button" data-modal="support">Support</button>
+      </div>
+
+      <div class="footer-copy">
+        © 2026 CarDesk US • Owned &amp; Operated by <strong>MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</strong> • All 50 U.S. States + Washington, D.C. &amp; Worldwide • Support: <a href="mailto:support@cardeskus.com">support@cardeskus.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- U.S. & Worldwide Compliance Modal -->
+  <div id="policy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title">Policy</h3>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Built-in Interactive Logic (Instant Load, Tabs, Mobile Menu, FAQ & Compliance Modals) -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Mobile Navigation Drawer */
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var isOpen = drawer.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* 2. Interactive 5-Tool Deep-Dive Tabs */
+      var explorerTabs = document.querySelectorAll('.explorer-tab');
+      var explorerPanels = document.querySelectorAll('.explorer-panel');
+
+      function activateTab(tabKey) {
+        explorerTabs.forEach(function (tab) {
+          var isMatch = tab.getAttribute('data-tab') === tabKey;
+          tab.classList.toggle('active', isMatch);
+          tab.setAttribute('aria-selected', String(isMatch));
+        });
+        explorerPanels.forEach(function (panel) {
+          var isMatch = panel.id === 'panel-' + tabKey;
+          panel.classList.toggle('active', isMatch);
+        });
+      }
+
+      explorerTabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-tab');
+          if (key) activateTab(key);
+        });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var dir = e.key === 'ArrowRight' ? 1 : -1;
+            var nextIndex = (index + dir + explorerTabs.length) % explorerTabs.length;
+            var nextTab = explorerTabs[nextIndex];
+            var nextKey = nextTab.getAttribute('data-tab');
+            if (nextKey) {
+              activateTab(nextKey);
+              nextTab.focus();
+            }
+          }
+        });
+      });
+
+      /* 3. FAQ Accordion */
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        var btn = item.querySelector('.faq-question');
+        var answer = item.querySelector('.faq-answer');
+        if (!btn || !answer) return;
+
+        btn.addEventListener('click', function () {
+          var isActive = item.classList.contains('active');
+          faqItems.forEach(function (other) {
+            other.classList.remove('active');
+            var otherBtn = other.querySelector('.faq-question');
+            var otherAns = other.querySelector('.faq-answer');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+            if (otherAns) otherAns.style.maxHeight = null;
+          });
+          if (!isActive) {
+            item.classList.add('active');
+            btn.setAttribute('aria-expanded', 'true');
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+          }
+        });
+      });
+
+      /* 4. U.S. & Worldwide Compliance Modals */
+      var policyContent = {
+        refund: {
+          title: '7-Day Refund Policy — CarDesk US',
+          html:
+            '<p><strong>Effective Date:</strong> January 1, 2026 &nbsp;|&nbsp; <strong>Operator:</strong> MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</p>' +
+            '<h4>1. 100% Free Tools vs. Optional One-Time Paid Passes</h4>' +
+            '<ul>' +
+            '<li><strong>100% Free Forever (No Paywall):</strong> Dashboard Light &amp; OBD Checker (<code>obdcheck.cardeskus.com</code>), Free Toll &amp; DMV Scam Checker (<code>scamcheck.cardeskus.com</code>), and Gas Receipt &amp; MPG Tracker (<code>gas.cardeskus.com</code>).</li>' +
+            '<li><strong>Optional One-Time Upgrades (Zero Subscriptions):</strong> Parking &amp; Camera Ticket Appeal Packets on <code>ticket.cardeskus.com</code> ($9.99 single ticket / $14.99 3-ticket bundle) and BuyerCheck AI 5-Car NHTSA VIN Pass on <code>buyercheck.cardeskus.com</code> ($8.99 one-time).</li>' +
+            '</ul>' +
+            '<h4>2. 7-Day No-Questions-Asked Refund Guarantee</h4>' +
+            '<p>All one-time digital purchases across the CarDesk US ecosystem are backed by our <strong>7-Day Refund Policy</strong>. If you encounter a technical issue, duplicate charge, or are unsatisfied with your generated packet or pass:</p>' +
+            '<ul>' +
+            '<li>Email <a href="mailto:support@cardeskus.com" style="color:#38f6ff;font-weight:700;">support@cardeskus.com</a> within <strong>7 calendar days</strong> of your purchase date.</li>' +
+            '<li>Include the checkout email address and your order/receipt ID.</li>' +
+            '</ul>' +
+            '<h4>3. Refund Processing Timeline</h4>' +
+            '<p>Approved refunds are initiated within 1–2 business days to your original payment method and typically reflect on U.S. and international bank or card statements within 5–10 business days depending on your card issuer.</p>'
+        },
+        terms: {
+          title: 'Terms of Service — CarDesk US',
+          html:
+            '<p><strong>Effective Date:</strong> January 1, 2026 &nbsp;|&nbsp; <strong>Operator:</strong> MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</p>' +
+            '<h4>1. Acceptance of Terms</h4>' +
+            '<p>By accessing <code>www.cardeskus.com</code> or any official CarDesk US subdomain (<code>ticket.cardeskus.com</code>, <code>buyercheck.cardeskus.com</code>, <code>obdcheck.cardeskus.com</code>, <code>scamcheck.cardeskus.com</code>, <code>gas.cardeskus.com</code>), you agree to these Terms of Service.</p>' +
+            '<h4>2. Independent Self-Help Software (Not Legal, Tax, Mechanical, or DMV Advice)</h4>' +
+            '<p>CarDesk US provides automated AI self-help automotive software for informational and productivity purposes only. We are <strong>NOT</strong> a law firm, attorney, CPA/tax advisor, certified mechanic, licensed vehicle inspector, auto dealership, toll authority, or state/federal DMV or government agency.</p>' +
+            '<h4>3. Tool-Specific User Responsibilities</h4>' +
+            '<ul>' +
+            '<li><strong>Ticket AI:</strong> Municipal courts and agencies make all final dismissal decisions. Always verify local filing rules and strict city deadlines before submitting.</li>' +
+            '<li><strong>BuyerCheck AI:</strong> Public U.S. DOT NHTSA records do not replace a physical title check at your state DMV or an independent mechanic Pre-Purchase Inspection (PPI).</li>' +
+            '<li><strong>OBD &amp; Dash Light Checker:</strong> Road safety always comes first. Pull over safely immediately whenever a critical RED warning light or flashing Check Engine Light appears.</li>' +
+            '<li><strong>Toll &amp; DMV Scam Checker:</strong> Always verify real toll balances or DMV notices directly through official <code>.gov</code> or authorized state toll portals.</li>' +
+            '<li><strong>Gas &amp; MPG Tracker:</strong> IRS standard mileage benchmarks ($0.70/mile) and tax bracket estimates are informational only — confirm official deductions with a licensed CPA.</li>' +
+            '</ul>' +
+            '<h4>4. Intellectual Property &amp; Limitation of Liability</h4>' +
+            '<p>All branding, UI design, and software belong to MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED. Services are provided “AS IS” to the fullest extent permitted under U.S. and applicable international law.</p>'
+        },
+        privacy: {
+          title: 'Privacy Policy (U.S. / CCPA / Worldwide)',
+          html:
+            '<p><strong>Effective Date:</strong> January 1, 2026 &nbsp;|&nbsp; <strong>Operator:</strong> MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</p>' +
+            '<h4>1. Privacy-First, Minimal-Data Architecture</h4>' +
+            '<ul>' +
+            '<li><strong>Master Hub (<code>www.cardeskus.com</code>):</strong> Functions purely as a fast navigation hub with zero forced user accounts or personal profile storage.</li>' +
+            '<li><strong>Gas Receipt &amp; MPG Tracker (<code>gas.cardeskus.com</code>):</strong> All fuel logs and CSV exports stay strictly in your own browser’s <code>LocalStorage</code> (with 1-click delete). Receipt photos are never permanently stored on any server.</li>' +
+            '<li><strong>OBD &amp; Dash Light Checker (<code>obdcheck.cardeskus.com</code>):</strong> Dashboard and printout photos are analyzed in real time with zero permanent server photo storage.</li>' +
+            '<li><strong>Toll &amp; DMV Scam Checker (<code>scamcheck.cardeskus.com</code>):</strong> Requires zero login or credit card; uploaded SMS screenshots are never stored in a database.</li>' +
+            '<li><strong>Ticket AI &amp; BuyerCheck AI:</strong> Payments are processed securely through PCI-DSS compliant third-party payment providers; CarDesk US never stores full credit or debit card numbers.</li>' +
+            '</ul>' +
+            '<h4>2. Zero Data Selling Guarantee</h4>' +
+            '<p>We <strong>never</strong> sell, rent, or broker your personal information, VIN lookups, vehicle searches, or contact details to car dealerships, insurance marketers, or third-party data brokers.</p>' +
+            '<h4>3. U.S. State &amp; Global Privacy Rights (CCPA/CPRA, Virginia, Colorado, Texas, GDPR)</h4>' +
+            '<p>U.S. and worldwide users have the right to request access to, correction of, or deletion of any personal information associated with support emails or orders. Email <a href="mailto:support@cardeskus.com" style="color:#38f6ff;font-weight:700;">support@cardeskus.com</a> with the subject line <strong>“Privacy Request”</strong>.</p>' +
+            '<h4>4. Children’s Privacy (COPPA)</h4>' +
+            '<p>CarDesk US utilities are intended for licensed drivers and adults aged 16+ and are not directed to children under 13.</p>'
+        },
+        support: {
+          title: 'CarDesk US Customer Support',
+          html:
+            '<h4>Official Support for All 5 CarDesk US Tools</h4>' +
+            '<p>Need help with <strong>Ticket Appeal AI</strong>, <strong>BuyerCheck AI</strong>, <strong>OBD &amp; Dash Light Checker</strong>, <strong>Toll &amp; DMV Scam Checker</strong>, or <strong>Gas Receipt &amp; MPG Tracker</strong>?</p>' +
+            '<ul>' +
+            '<li><strong>Support Email:</strong> <a href="mailto:support@cardeskus.com" style="color:#38f6ff;font-weight:700;">support@cardeskus.com</a></li>' +
+            '<li><strong>Response Time:</strong> Typically within 24 hours (Monday–Saturday)</li>' +
+            '<li><strong>Coverage:</strong> All 50 U.S. States + Washington, D.C. &amp; Worldwide</li>' +
+            '<li><strong>Operated By:</strong> MANKINIAMMA TECHNOLOGIES PRIVATE LIMITED</li>' +
+            '</ul>' +
+            '<p>For faster assistance with 7-Day Refund requests or Ticket AI / BuyerCheck orders, please include your checkout email and order ID.</p>'
+        }
+      };
+
+      var modalBackdrop = document.getElementById('policy-modal');
+      var modalTitle = document.getElementById('modal-title');
+      var modalBody = document.getElementById('modal-body');
+      var modalClose = document.getElementById('modal-close');
+
+      function openModal(key) {
+        var data = policyContent[key];
+        if (!data || !modalBackdrop) return;
+        modalTitle.textContent = data.title;
+        modalBody.innerHTML = data.html;
+        modalBackdrop.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        if (!modalBackdrop) return;
+        modalBackdrop.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('[data-modal]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          openModal(trigger.getAttribute('data-modal'));
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modalBackdrop) {
+        modalBackdrop.addEventListener('click', function (e) {
+          if (e.target === modalBackdrop) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
